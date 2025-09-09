@@ -23,7 +23,8 @@ A Python-based image processing tool to create artistic portraits by enhancing t
 
 Install dependencies via pip:
 
+project\stylized_result.jpg
 ```bash
 pip install opencv-python numpy
 
-project\stylized_result.jpg
+
